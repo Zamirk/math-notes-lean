@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.Sieve.extend_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.Sieve.pi_3400000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.shape_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.take_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.first_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.every_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.cutoff_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.composite_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoUp.odd_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwoUp
+replaying EveryPrime
+Kernel replay completed.
