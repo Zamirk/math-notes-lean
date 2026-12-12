@@ -10,6 +10,8 @@ In the squarefree Two-Up sequence [A354790](https://oeis.org/A354790), write dow
 
 **Fix any prime $p$. Eventually, whenever $p$ divides the term at position $r$, its next appearance is exactly at $2r+1$.** The window rule forbids any earlier return. The theorem shows that eventually the sequence never waits longer.
 
+[Earlier work](https://github.com/lefttosolve2/open-math-agents/pull/162203) shows that each prime returns infinitely often. [Exact schedules for 2 and 3](https://github.com/lefttosolve2/open-math-agents/pull/249717) were also known. The theorem here gives an exact eventual schedule and a sufficient cutoff for **every** prime in the squarefree sequence.
+
 For example, the first occurrences of 5 are at positions $4,14,29,59,119,239,\ldots$ Adding one gives $5,15,30,60,120,240,\ldots$ After a delay, the visible values double.
 
 ![Occurrences of the first ten primes among 10,000 terms, on a log scale of the shifted index.](figures/returns.svg)
