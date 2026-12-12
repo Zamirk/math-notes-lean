@@ -1,0 +1,11 @@
+OMA guard: ok
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientPair.largePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientPair.leftFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientPair.rightFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientPair.leftPhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientPair.rightPhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientPair.samePhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientPair.thirdDifferent' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA guard: ok
+replaying Check339883

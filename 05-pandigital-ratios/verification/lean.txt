@@ -1,0 +1,38 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Pandigital/RatioBound
+Checking Pandigital/Carry
+Checking Pandigital/Families
+Checking Pandigital/Small
+Checking Pandigital/Zero
+Checking Pandigital/One
+Checking Pandigital/Two
+Checking Pandigital
+'Pandigital.value_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.ratio_range' depends on axioms: [propext, Quot.sound]
+'Pandigital.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.count_carries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.triple_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.five_to_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.zero_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.one_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.two_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.tripling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.beats_proposal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pandigital.not_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pandigital.RatioBound
+replaying Pandigital.Carry
+replaying Pandigital.Families
+replaying Pandigital.Small
+replaying Pandigital.Zero
+replaying Pandigital.One
+replaying Pandigital.Two
+replaying Pandigital
+replaying Pandigital.Two
+replaying Pandigital.Carry
+replaying Pandigital.RatioBound
+replaying Pandigital.Zero
+replaying Pandigital.Small
+replaying Pandigital.Families
+replaying Pandigital.One
+Kernel replay completed.

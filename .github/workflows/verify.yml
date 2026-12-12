@@ -14,10 +14,10 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       MATHLIB_NO_CACHE_ON_UPDATE: "1"
-      LEAN_NUM_THREADS: "2"
+      LEAN_NUM_THREADS: "1"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -30,19 +30,12 @@ jobs:
           "$RUNNER_TEMP/elan-init" -y --no-modify-path --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
           "$HOME/.elan/bin/lean" --version
-      - name: Fetch pinned Mathlib and the required cache
+      - name: Fetch Mathlib and the required cache
+        run: bash prepare.sh
+      - name: Compile every chapter, audit axioms and replay the kernel
+        run: lake env bash verify.sh
+      - name: Reproduce figures and verify files
         run: |
-          lake update
-          lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' GreedyBits.lean | sort -u)
-      - name: Build, check theorem axioms and replay the kernel
-        run: |
-          grep -Fx '#print axioms OMA.solution' Audit.lean
-          grep -Fx '#print axioms MaskChain.ordered' Audit.lean
-          grep -Fx '#print axioms MaskChain.growth' Audit.lean
-          grep -Fx '#print axioms MaskChain.tends_to_infinity' Audit.lean
-          grep -Fx '#print axioms MaskChain.square_bound' Audit.lean
-          lake env bash verify.sh
-      - name: Cross-check exact values and reproduce the plot
-        run: |
-          python3 check.py
-          git diff --exit-code -- figures/
+          bash reproduce.sh
+          git diff --exit-code
+          sha256sum --check SHA256SUMS

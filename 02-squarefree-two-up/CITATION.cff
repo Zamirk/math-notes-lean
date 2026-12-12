@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this repository for the all-prime extension. Please credit the earlier proof and contributors in ATTRIBUTION.md."
+type: software
+title: "Eventual return of every prime in the squarefree Two-Up sequence"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/math-notes-lean"
+url: "https://github.com/Zamirk/math-notes-lean/tree/main/02-squarefree-two-up"
+abstract: "A Lean proof of an explicit eventual doubling pattern for the indices of every prime divisor in A354790. Based on work by FahadSirafy and developed with OpenAI Codex."
+license: Apache-2.0

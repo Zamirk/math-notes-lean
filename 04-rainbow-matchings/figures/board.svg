@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="474" viewBox="0 0 1120 474" role="img" aria-labelledby="title description">
+<title id="title">One rainbow edge, three surviving disjoint edges</title>
+<desc id="description">Rows form one color class. Columns form the other. The nine points are the vertices of a 3 × 3 board.</desc>
+<rect width="1120" height="474" rx="16" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="48.00" font-size="26" text-anchor="start" font-weight="700" fill="#132e42">One rainbow edge, three surviving disjoint edges</text>
+<text x="42.00" y="80.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">Rows form one color class. Columns form the other. The nine points are the vertices of a 3 × 3 board.</text>
+<text x="210.00" y="142.00" font-size="19" text-anchor="middle" font-weight="700" fill="#132e42">Both colors</text>
+<path d="M121.00,206.00 L299.00,206.00" fill="none" stroke="#006e66" stroke-width="11" stroke-linecap="round"/>
+<path d="M148.00,179.00 L148.00,357.00" fill="none" stroke="#b84617" stroke-width="11" stroke-linecap="round"/>
+<path d="M121.00,268.00 L299.00,268.00" fill="none" stroke="#006e66" stroke-width="11" stroke-linecap="round"/>
+<path d="M210.00,179.00 L210.00,357.00" fill="none" stroke="#b84617" stroke-width="11" stroke-linecap="round"/>
+<path d="M121.00,330.00 L299.00,330.00" fill="none" stroke="#006e66" stroke-width="11" stroke-linecap="round"/>
+<path d="M272.00,179.00 L272.00,357.00" fill="none" stroke="#b84617" stroke-width="11" stroke-linecap="round"/>
+<circle cx="148.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="148.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="148.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="210.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="210.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="210.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="272.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="272.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="272.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<text x="210.00" y="405.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">Every row meets every column.</text>
+<path d="M385.00,118.00 L385.00,415.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="560.00" y="142.00" font-size="19" text-anchor="middle" font-weight="700" fill="#132e42">Delete the columns</text>
+<path d="M471.00,206.00 L649.00,206.00" fill="none" stroke="#006e66" stroke-width="11" stroke-linecap="round"/>
+<path d="M471.00,268.00 L649.00,268.00" fill="none" stroke="#006e66" stroke-width="11" stroke-linecap="round"/>
+<path d="M471.00,330.00 L649.00,330.00" fill="none" stroke="#006e66" stroke-width="11" stroke-linecap="round"/>
+<circle cx="498.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="498.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="498.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="560.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="560.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="560.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="622.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="622.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="622.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<text x="560.00" y="405.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">Three disjoint rows remain.</text>
+<path d="M735.00,118.00 L735.00,415.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="910.00" y="142.00" font-size="19" text-anchor="middle" font-weight="700" fill="#132e42">Delete the rows</text>
+<path d="M848.00,179.00 L848.00,357.00" fill="none" stroke="#b84617" stroke-width="11" stroke-linecap="round"/>
+<path d="M910.00,179.00 L910.00,357.00" fill="none" stroke="#b84617" stroke-width="11" stroke-linecap="round"/>
+<path d="M972.00,179.00 L972.00,357.00" fill="none" stroke="#b84617" stroke-width="11" stroke-linecap="round"/>
+<circle cx="848.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="848.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="848.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="910.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="910.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="910.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="972.00" cy="206.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="972.00" cy="268.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="972.00" cy="330.00" r="8" fill="#132e42" stroke="#fbfcfa" stroke-width="1"/>
+<text x="910.00" y="405.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">Three disjoint columns remain.</text>
+<path d="M42.00,428.00 L1078.00,428.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="560.00" y="457.00" font-size="16" text-anchor="middle" font-weight="400" fill="#132e42">Deleting either color leaves a matching of size 3. No smaller universal factor works for triples.</text>
+</g>
+</svg>

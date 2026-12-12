@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite this repository for the immediate successor bounds and credit the original work listed in ATTRIBUTION.md."
+message: "Please cite the chapter you use and credit the original work linked in ATTRIBUTION.md."
 type: software
-title: "Immediate successors in the greedy disjoint-bit permutation A109812"
+title: "Mathematical notes in Lean"
 authors:
   - family-names: Kahvedzic
     given-names: Samir
 date-released: 2026-12-12
-repository-code: "https://github.com/Zamirk/greedy-bits-lean"
-abstract: "A Lean proof of divergence and a quantitative lower bound for A352921, developed with OpenAI Codex using earlier work by JohannesDav and Dugongue."
-license: Apache-2.0
+repository-code: "https://github.com/Zamirk/math-notes-lean"
+abstract: "Six Lean studies of greedy sequences, estimates for Erdős problems and counterexamples in number theory. Reproducible figures and AI assistance from OpenAI Codex."

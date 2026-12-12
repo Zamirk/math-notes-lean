@@ -1,23 +1,18 @@
-# Sources and authorship
+# Sources, authorship and reuse
 
-## Sequence and questions
+Samir Kahvedzic directed this work. OpenAI Codex assisted with the mathematics, formal proofs, checks, figures and exposition. The linked chapter notes identify the original questions, previous proofs and material adapted from other contributors.
 
-- [A109812](https://oeis.org/A109812) records the greedy sequence, the permutation argument and Rémy Sigrist’s ordering observation for submasks. David Broadhurst described the questions about the two ratios in 2022.
-- [A352920](https://oeis.org/A352920) discusses the two neighbours. [A352921](https://oeis.org/A352921) is the successor quotient. The tables here were generated from the greedy rule.
-- The [Left To Solve parent](https://lefttosolve.com/p/oeis-a109812) asks for more than the excursion property. Its [step R2.H2](https://lefttosolve.com/p/oeis-a109812.R2.H2) is the statement submitted in [PR #267238](https://github.com/lefttosolve2/open-math-agents/pull/267238).
+Each chapter retains its own attribution and licensing terms. A reference to a third-party license applies to the material identified in that chapter. This collection adds no blanket license or claim of priority. Lean checks the formal statements. Human peer review and platform credit are separate matters.
 
-## Lean sources
+## Chapter records
 
-The following files are pinned to the upstream revision used to check the submission.
+The links in the last column open the original public commits preserved in this repository. For the current proofs and figures, open the chapter in the first column.
 
-- [Statement by @Dugongue](https://github.com/lefttosolve2/open-math-agents/blob/0866cc72316c183c714b078d9b94d72a63147257/statements/oeis-a109812.lean). This project retains the sequence definitions.
-- [Reduction by @JohannesDav](https://github.com/lefttosolve2/open-math-agents/blob/0866cc72316c183c714b078d9b94d72a63147257/reductions/oeis-a109812.R2.lean). We use the prefix lemmas and H2 statement.
-- [Earlier proof by @JohannesDav](https://github.com/lefttosolve2/open-math-agents/blob/0866cc72316c183c714b078d9b94d72a63147257/proofs/oeis-a109812.R2.H2.lean), merged via [PR #260273](https://github.com/lefttosolve2/open-math-agents/pull/260273). This is the first solution to the step. We retain or adapt the elementary permutation lemmas, rank obstruction, guarded masks and encoding lemmas.
-
-## Changes and limitations
-
-Samir Kahvedzic directed this work. OpenAI Codex developed the Lean changes, wrote the exposition, ran the checks and generated the figures. The standalone file combines the relevant material with targeted imports and omits the parent conjecture. The shorter proof uses a decreasing chain of immediate successors. The additional quantitative theorem applies the earlier counting method to successors and identifies where the maximum occurs.
-
-The counts of 13,656 and 7,319 apply to the two platform proof files using [the platform counter](https://github.com/lefttosolve2/open-math-agents/blob/0866cc72316c183c714b078d9b94d72a63147257/tools/prooflen.py). The standalone file also includes dependencies and the quantitative bound. No claim of mathematical priority, platform credit or human peer review is made.
-
-See the [Apache 2.0 license](LICENSE) and [upstream notice](NOTICE).
+| Chapter | Sources | Licensing records | Original commit |
+|---|---|---|---|
+| [Greedy binary sequence](01-greedy-bits/README.md) | [Attribution](01-greedy-bits/ATTRIBUTION.md) | [LICENSE](01-greedy-bits/LICENSE) · [NOTICE](01-greedy-bits/NOTICE) | [`086dbb829`](https://github.com/Zamirk/math-notes-lean/tree/086dbb829aaa9dd963276692911f75e9878eafb3) |
+| [Squarefree Two-Up](02-squarefree-two-up/README.md) | [Attribution](02-squarefree-two-up/ATTRIBUTION.md) | [LICENSE](02-squarefree-two-up/LICENSE) · [NOTICE](02-squarefree-two-up/NOTICE) | [`6b0f4c720`](https://github.com/Zamirk/math-notes-lean/tree/6b0f4c720c304e3966ff72af155381e2518a8548) |
+| [Density estimates](03-density-estimates/README.md) | [Attribution](03-density-estimates/ATTRIBUTION.md) | [LICENSE](03-density-estimates/LICENSE) · [NOTICE](03-density-estimates/NOTICE) | [`3dc77e09d`](https://github.com/Zamirk/math-notes-lean/tree/3dc77e09d74bd546519416d63269efd980892eb8) |
+| [Rainbow matchings](04-rainbow-matchings/README.md) | [Attribution](04-rainbow-matchings/ATTRIBUTION.md) | [LICENSE](04-rainbow-matchings/LICENSE) · [NOTICE](04-rainbow-matchings/NOTICE) | [`a4f898d45`](https://github.com/Zamirk/math-notes-lean/tree/a4f898d45e12565849916f09456612384b02a35d) |
+| [Pandigital ratios](05-pandigital-ratios/README.md) | [Attribution](05-pandigital-ratios/ATTRIBUTION.md) | No separate license stated | [`644abc749`](https://github.com/Zamirk/math-notes-lean/tree/644abc74918f31a99a0c6ca9c21f50d0e3018d0d) |
+| [Equal totients](06-equal-totients/README.md) | [Attribution](06-equal-totients/ATTRIBUTION.md) | [LICENSE](06-equal-totients/LICENSE) · [NOTICE](06-equal-totients/NOTICE) | [`1ad96713e`](https://github.com/Zamirk/math-notes-lean/tree/1ad96713eb011d1e59428d0ba6c42106d1b61e7d) |
