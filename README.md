@@ -35,7 +35,7 @@ A greedy rule can leave a detectable pattern thousands of terms later. The first
 
 | Chapter | Result | Figures | Lean |
 |---|---|---|---|
-| [07 · Sun’s antichains](07-sun-antichains/README.md) | Sharp bounds on the number of summands give exact minima for Mersenne numbers. | [View](#07-sun-antichains) | [Proof](07-sun-antichains/Mersenne.lean) |
+| [07 · Sun’s antichains](https://github.com/Zamirk/sun-antichains-lean) | Sharp bounds on the number of summands give exact minima for Mersenne numbers. | [View](#07-sun-antichains) | [Proof](07-sun-antichains/Mersenne.lean) |
 | [08 · Gerasimov’s chains](08-gerasimov-chains/README.md) | A test for extending a solution by a prime yields infinite chains and a classification of residue classes. | [View](#08-gerasimov-chains) | [Proof](08-gerasimov-chains/Extensions.lean) |
 
 ## Figures
@@ -137,6 +137,8 @@ Euler’s totient counts the integers up to each input that are coprime to it. S
 <a name="07-sun-antichains"></a>
 
 ### 07 · Divisibility antichains
+
+[Standalone project](https://github.com/Zamirk/sun-antichains-lean) · [Illustrated note (PDF)](https://github.com/Zamirk/sun-antichains-lean/blob/main/Sun-antichains.pdf) · [Collection edition](07-sun-antichains/README.md)
 
 **How many terms are needed for a Mersenne number?** Use distinct terms, each a power of two plus a power of four. No term may divide another. For r ≥ 2 the minimum for 2ʳ − 1 is half of r rounded up. For general targets above two except four, three times the decimal logarithm suffices.
 

@@ -2,6 +2,8 @@
 
 [← Mathematical notes in Lean](../README.md) · Chapter 07 of 08
 
+**[Sun’s divisibility antichains](https://github.com/Zamirk/sun-antichains-lean)** is the maintained project. It includes a [two-page research note](https://github.com/Zamirk/sun-antichains-lean/blob/main/Sun-antichains.pdf) and the latest Lean proofs. This chapter preserves the collection edition and its original links.
+
 [![Lean verification](https://github.com/Zamirk/math-notes-lean/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Zamirk/math-notes-lean/actions/workflows/verify.yml)
 
 **Ten needs three terms. The number 1,023 needs exactly five.** The allowed terms are $2^j+4^k$ for nonnegative integers $j,k$. Use each value at most once. No chosen value may divide another. A set satisfying this last condition is a divisibility antichain.

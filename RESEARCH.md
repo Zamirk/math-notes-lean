@@ -698,7 +698,7 @@ with this example. This note makes no claim of priority.
 
 ## 07 · Divisibility antichains
 
-[Chapter](07-sun-antichains/README.md) · [Lean proof](07-sun-antichains/Mersenne.lean) · [Data and figures](07-sun-antichains/figures) · [Verification log](07-sun-antichains/verification/lean.txt) · [Sources](07-sun-antichains/ATTRIBUTION.md)
+[Standalone project](https://github.com/Zamirk/sun-antichains-lean) · [Illustrated note (PDF)](https://github.com/Zamirk/sun-antichains-lean/blob/main/Sun-antichains.pdf) · [Collection edition](07-sun-antichains/README.md) · [Lean proof](07-sun-antichains/Mersenne.lean) · [Data and figures](07-sun-antichains/figures) · [Verification log](07-sun-antichains/verification/lean.txt) · [Sources](07-sun-antichains/ATTRIBUTION.md)
 
 **Ten needs three terms. The number 1,023 needs exactly five.** The allowed terms are $2^j+4^k$ for nonnegative integers $j,k$. Use each value at most once. No chosen value may divide another. A set satisfying this last condition is a divisibility antichain.
 

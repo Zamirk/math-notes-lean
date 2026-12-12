@@ -6,7 +6,7 @@ authors:
   - family-names: Kahvedzic
     given-names: Samir
 date-released: 2026-12-12
-repository-code: "https://github.com/Zamirk/math-notes-lean"
+repository-code: "https://github.com/Zamirk/sun-antichains-lean"
 url: "https://github.com/Zamirk/math-notes-lean/tree/main/07-sun-antichains"
 abstract: "Lean proofs of a sharp logarithmic bound for Sun’s conjecture on OEIS A226806 and the minimum number of summands for every Mersenne number greater than one. Developed with OpenAI Codex."
 license: Apache-2.0
