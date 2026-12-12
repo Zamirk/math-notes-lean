@@ -27,13 +27,13 @@ A greedy rule can leave a detectable pattern thousands of terms later. The first
 | [05 · Pandigital ratios](05-pandigital-ratios/README.md) | A proposed maximum fails in every base from four onward. A separate search finds the actual maxima through base ten. | [Proof](05-pandigital-ratios/Pandigital.lean) |
 | [06 · Equal totients](06-equal-totients/README.md) | Two odd integers six apart disprove a proposed intermediate claim. The four-term OEIS question remains open. | [Proof](06-equal-totients/TotientPair.lean#L85) |
 
-**A prime that keeps coming back.** In the squarefree Two-Up sequence, the prime 5 occurs at positions 4, 14, 29, 59, 119 and 239. From 14 onward, these positions follow the rule $r \mapsto 2r+1$. [Chapter 2](02-squarefree-two-up/README.md) proves eventual recurrence for every prime.
+**A prime that keeps coming back.** In the squarefree Two-Up sequence, the prime 5 occurs at positions 4, 14, 29, 59, 119 and 239. Starting at 14, the displayed positions follow the rule $r \mapsto 2r+1$. [Chapter 2](02-squarefree-two-up/README.md) proves eventual recurrence for every prime.
 
 ![Return positions for primes in the squarefree Two-Up sequence.](02-squarefree-two-up/figures/returns.svg)
 
 ## Reproduce the results
 
-Install [Elan](https://github.com/leanprover/elan), Bash and Python 3.9 or later. The pandigital enumeration also needs a C++17 compiler. Run these commands from the repository root.
+Install [Elan](https://github.com/leanprover/elan), Git, Bash and Python 3.10 or later. The pandigital enumeration also needs a C++17 compiler. Run these commands from the repository root.
 
 ```sh
 bash prepare.sh
@@ -43,4 +43,4 @@ bash reproduce.sh
 
 All six chapters use Lean 4.33.1 and the same [Mathlib revision](lakefile.toml). Each chapter has its own build directory so that identically named declarations stay separate. The [workflow](.github/workflows/verify.yml) runs 55 named axiom checks, replays 16 modules through the Lean kernel and regenerates 11 figures. The numerical experiments supplement the formal proofs.
 
-To check just one result, follow the instructions in its chapter. [Sources and authorship](ATTRIBUTION.md) records earlier work, reuse terms and the original commits.
+To check just one result, open its chapter and follow the instructions there. [Sources and authorship](ATTRIBUTION.md) records earlier work, reuse terms and the original commits.

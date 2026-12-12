@@ -51,6 +51,8 @@ In base 2 the words have values 1 and 2, so no ratio is strictly between 1 and 2
 
 ## Reproduce the checks
 
+From the collection root, run `cd 05-pandigital-ratios` once before using the commands below.
+
 Use Elan, Bash, Python 3.9 or newer and a C++17 compiler. The [workflow](../.github/workflows/verify.yml) runs on pushes and pull requests.
 
 ```bash

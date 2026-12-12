@@ -53,6 +53,8 @@ The [separate submission for A355895](https://github.com/lefttosolve2/open-math-
 
 ## Reproduce the checks
 
+From the collection root, run `cd 02-squarefree-two-up` once before using the commands below.
+
 Use Elan, Git, Bash and Python 3.10 or later. The project pins Lean 4.33.1 and Mathlib.
 
 ~~~sh

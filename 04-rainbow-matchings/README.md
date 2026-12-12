@@ -43,7 +43,9 @@ The examples establish sharpness of the uniform coefficient through $k=1$. They 
 
 ## Reproduce
 
-With Elan, Git, Bash and Python 3 installed, run these commands from the repository root.
+From the collection root, run `cd 04-rainbow-matchings` once before using the commands below.
+
+With Elan, Git, Bash and Python 3 installed, run these commands from this directory.
 
 ```sh
 lake update

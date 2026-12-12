@@ -46,6 +46,8 @@ The full [A109812 conjecture](https://lefttosolve.com/p/oeis-a109812) includes a
 
 ## Reproduce the checks
 
+From the collection root, run `cd 01-greedy-bits` once before using the commands below.
+
 Use Elan, Git, Bash and Python 3.10 or later. The pinned project uses Lean 4.33.1.
 
 ~~~sh

@@ -56,9 +56,11 @@ The estimate here supplies the analytic implication. The separate hypothesis tha
 
 ## Reproduce
 
+From the collection root, run `cd 03-density-estimates` once before using the commands below.
+
 [Threshold.lean](Threshold.lean) contains the crossing, the fixed-size criterion, the classification and the original existence statement. The [local log](verification/lean.txt) records six axiom checks and kernel replay. The figures illustrate the formulas with floating-point calculations. Lean verifies the arguments over real numbers.
 
-With Elan, Git, Bash and Python 3 installed, run the following from the repository root.
+With Elan, Git, Bash and Python 3 installed, run the following from this directory.
 
 ```sh
 lake update

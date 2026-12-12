@@ -39,6 +39,8 @@ The parent question involves $m,m+6,m+12,m+18$. Here $31$ divides $m+12$, so $3$
 
 ## Reproduce the result
 
+From the collection root, run `cd 06-equal-totients` once before using the commands below.
+
 Run the search with Python 3.10 or later. It uses only the standard library. The [derivation](Search.md) explains how four small primes determine the last two factors.
 
 ~~~sh
