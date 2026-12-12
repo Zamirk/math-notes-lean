@@ -51,6 +51,12 @@ This proves the eventual doubling pattern for the **squarefree** sequence. The r
 
 The [separate submission for A355895](https://github.com/lefttosolve2/open-math-agents/pull/267507) shortens the proof about **2** by replacing 191 individual sieve derivations with [one extension lemma](TwoUp.lean#L1470). Its counted length falls from 172,101 to 137,052 characters. The general theorem is published here separately from that submission.
 
+## More about the proof
+
+The proof uses 191 exact counts of primes. Lean checks the counts, and a separate Python sieve reproduces them. Dividing by $x/\log x$ shows their scale. [How the counts enter the proof](Proof.md#verifying-the-prime-counts) · [Data](figures/prime-counts.csv)
+
+![The 191 independently verified prime counts divided by x over log x, plotted against the sieve endpoints.](figures/prime-counts.svg)
+
 ## Reproduce the checks
 
 From the collection root, run `cd 02-squarefree-two-up` once before using the commands below.

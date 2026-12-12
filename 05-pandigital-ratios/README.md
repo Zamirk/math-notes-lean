@@ -49,6 +49,12 @@ The general maximum in Question 1 remains undetermined here. Two separate intege
 
 In base 2 the words have values 1 and 2, so no ratio is strictly between 1 and 2. In base 7, tripling disproves the proposal even though $5/3$ beats tripling. [How the searches exclude every other ratio](Enumeration.md) · [Download the table](figures/maxima.csv)
 
+## More about the proof
+
+The construction for tripling fixes each carry so that many permutations work. In this base-14 example, read from the units digit on the left. Each block ends with carry zero. [How the construction works](Proof.md#2-building-many-pairs-at-ratio-three)
+
+![Multiplication by three in base 14. The first five columns and three subsequent groups each finish with carry zero.](figures/carries.svg)
+
 ## Reproduce the checks
 
 From the collection root, run `cd 05-pandigital-ratios` once before using the commands below.
