@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Gerasimov.old_modulus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.prime_step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.step_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.exists_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.Chain.strictMono' depends on axioms: [propext, Quot.sound]
+'Gerasimov.Chain.congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.Chain.multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.Chain.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.squarefree_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.infinite_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.squarefree_by_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.infinite_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.Solution.power_two_divides_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.power_two_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.Solution.valuation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.infinite_valuation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.Solution.prime_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.Solution.odd_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.repeat_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.infinite_mod_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gerasimov.exists_mod_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Extensions
+replaying Residues
+Kernel replay completed.
