@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the counterexample and credit the underlying reduction and prior work as listed in ATTRIBUTION.md."
+type: software
+title: "Equal totients six apart under a prime residue restriction"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/equal-totients-lean"
+abstract: "A Lean counterexample to an auxiliary two-term hypothesis in a reduction of OEIS A339883. Developed with OpenAI Codex."
+license: Apache-2.0
