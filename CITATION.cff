@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean development and credit prior contributions as listed in ATTRIBUTION.md."
+type: software
+title: "Exact thresholds for a stretched exponential estimate"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/density-threshold-lean"
+abstract: "A sharp finite crossing criterion and a classification of all positive exponents and coefficients for an auxiliary inequality from Erdős 142. Developed with OpenAI Codex."
+license: Apache-2.0

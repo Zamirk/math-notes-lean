@@ -1,0 +1,9 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ProgressionCutoff.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionCutoff.all_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionCutoff.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionCutoff.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionCutoff.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProgressionCutoff.densityThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Threshold
+Kernel replay completed.
