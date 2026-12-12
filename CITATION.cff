@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean disproof and finite searches. See ATTRIBUTION.md for earlier work."
+type: software
+title: "Pandigital ratios and a proposed maximum in MathOverflow 176028"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/pandigital-ratios-lean"
+abstract: "A Lean disproof of the proposed maximizing ratio in every base from four onward, with exact computational maxima through base ten. Developed with OpenAI Codex."

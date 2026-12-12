@@ -1,0 +1,9 @@
+base,proposed_pairs,maximum_pairs,maximizers,common_divisor,suffix_width,numerator_limit,after_residue_bounds,ratios_counted_exactly
+3,2,2,7/5,1,3,21,11,8
+4,3,8,2/1,3,3,19,8,6
+5,3,6,3/1,2,4,293,195,145
+6,5,144,2/1,5,3,41,28,9
+7,3,74,5/3,3,5,5446,2537,658
+8,7,4608,2/1,7,4,573,28,25
+9,5,15552,3/1,4,4,1614,1080,105
+10,7,230400,2/1,9,4,1097,43,65
