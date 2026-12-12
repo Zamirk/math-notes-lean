@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean development and credit prior contributions as listed in ATTRIBUTION.md."
+type: software
+title: "Divisibility antichains and Mersenne numbers"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/math-notes-lean"
+url: "https://github.com/Zamirk/math-notes-lean/tree/main/07-sun-antichains"
+abstract: "Lean proofs of a sharp logarithmic bound for Sun’s conjecture on OEIS A226806 and the minimum number of summands for every Mersenne number greater than one. Developed with OpenAI Codex."
+license: Apache-2.0

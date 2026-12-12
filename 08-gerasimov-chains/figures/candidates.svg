@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="506" viewBox="0 0 1120 506" role="img" aria-labelledby="title description">
+<title id="title">Which primes extend 377 for base 8?</title>
+<desc id="description">All six candidates divide 8³⁷⁸ + 1. Only those with q − 1 divisible by 28 give another solution.</desc>
+<rect width="1120" height="506" rx="16" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="48.00" font-size="26" text-anchor="start" font-weight="700" fill="#132e42">Which primes extend 377 for base 8?</text>
+<text x="42.00" y="80.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">All six candidates divide 8³⁷⁸ + 1. Only those with q − 1 divisible by 28 give another solution.</text>
+<text x="50.00" y="135.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">Prime q</text>
+<text x="227.00" y="135.00" font-size="17" text-anchor="middle" font-weight="700" fill="#132e42">(q − 1) mod 28</text>
+<text x="542.00" y="135.00" font-size="17" text-anchor="middle" font-weight="700" fill="#132e42">Order of 8 mod q</text>
+<text x="785.00" y="135.00" font-size="17" text-anchor="end" font-weight="700" fill="#132e42">377 × q</text>
+<text x="904.00" y="135.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">Solution?</text>
+<path d="M46.00,147.00 L1074.00,147.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="50.00" y="177.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">37</text>
+<path d="M166.00,172.00 L376.00,172.00" fill="none" stroke="#dce4e5" stroke-width="4" stroke-linecap="round"/>
+<path d="M166.00,172.00 L226.00,172.00" fill="none" stroke="#b84617" stroke-width="4" stroke-linecap="round"/>
+<path d="M226.00,165.00 l7,7 l-7,7 l-7,-7 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<text x="242.00" y="178.00" font-size="17" text-anchor="start" font-weight="700" fill="#b84617">8</text>
+<text x="542.00" y="178.00" font-size="17" text-anchor="middle" font-weight="400" fill="#132e42">12</text>
+<text x="785.00" y="178.00" font-size="17" text-anchor="end" font-weight="400" fill="#132e42">13,949</text>
+<text x="904.00" y="178.00" font-size="17" text-anchor="start" font-weight="700" fill="#b84617">No</text>
+<path d="M46.00,191.00 L1074.00,191.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="50.00" y="221.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">109</text>
+<path d="M166.00,216.00 L376.00,216.00" fill="none" stroke="#dce4e5" stroke-width="4" stroke-linecap="round"/>
+<path d="M166.00,216.00 L346.00,216.00" fill="none" stroke="#b84617" stroke-width="4" stroke-linecap="round"/>
+<path d="M346.00,209.00 l7,7 l-7,7 l-7,-7 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<text x="362.00" y="222.00" font-size="17" text-anchor="start" font-weight="700" fill="#b84617">24</text>
+<text x="542.00" y="222.00" font-size="17" text-anchor="middle" font-weight="400" fill="#132e42">12</text>
+<text x="785.00" y="222.00" font-size="17" text-anchor="end" font-weight="400" fill="#132e42">41,093</text>
+<text x="904.00" y="222.00" font-size="17" text-anchor="start" font-weight="700" fill="#b84617">No</text>
+<path d="M46.00,235.00 L1074.00,235.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="50.00" y="265.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">113</text>
+<path d="M166.00,260.00 L376.00,260.00" fill="none" stroke="#dce4e5" stroke-width="4" stroke-linecap="round"/>
+<path d="M166.00,260.00 L166.00,260.00" fill="none" stroke="#006e66" stroke-width="4" stroke-linecap="round"/>
+<circle cx="166.00" cy="260.00" r="7" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="182.00" y="266.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">0</text>
+<text x="542.00" y="266.00" font-size="17" text-anchor="middle" font-weight="400" fill="#132e42">28</text>
+<text x="785.00" y="266.00" font-size="17" text-anchor="end" font-weight="400" fill="#132e42">42,601</text>
+<text x="904.00" y="266.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">Yes</text>
+<path d="M46.00,279.00 L1074.00,279.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="50.00" y="309.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">757</text>
+<path d="M166.00,304.00 L376.00,304.00" fill="none" stroke="#dce4e5" stroke-width="4" stroke-linecap="round"/>
+<path d="M166.00,304.00 L166.00,304.00" fill="none" stroke="#006e66" stroke-width="4" stroke-linecap="round"/>
+<circle cx="166.00" cy="304.00" r="7" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="182.00" y="310.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">0</text>
+<text x="542.00" y="310.00" font-size="17" text-anchor="middle" font-weight="400" fill="#132e42">252</text>
+<text x="785.00" y="310.00" font-size="17" text-anchor="end" font-weight="400" fill="#132e42">285,389</text>
+<text x="904.00" y="310.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">Yes</text>
+<path d="M46.00,323.00 L1074.00,323.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="50.00" y="353.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">1,429</text>
+<path d="M166.00,348.00 L376.00,348.00" fill="none" stroke="#dce4e5" stroke-width="4" stroke-linecap="round"/>
+<path d="M166.00,348.00 L166.00,348.00" fill="none" stroke="#006e66" stroke-width="4" stroke-linecap="round"/>
+<circle cx="166.00" cy="348.00" r="7" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="182.00" y="354.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">0</text>
+<text x="542.00" y="354.00" font-size="17" text-anchor="middle" font-weight="400" fill="#132e42">28</text>
+<text x="785.00" y="354.00" font-size="17" text-anchor="end" font-weight="400" fill="#132e42">538,733</text>
+<text x="904.00" y="354.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">Yes</text>
+<path d="M46.00,367.00 L1074.00,367.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="50.00" y="397.00" font-size="17" text-anchor="start" font-weight="700" fill="#132e42">2,269</text>
+<path d="M166.00,392.00 L376.00,392.00" fill="none" stroke="#dce4e5" stroke-width="4" stroke-linecap="round"/>
+<path d="M166.00,392.00 L166.00,392.00" fill="none" stroke="#006e66" stroke-width="4" stroke-linecap="round"/>
+<circle cx="166.00" cy="392.00" r="7" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="182.00" y="398.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">0</text>
+<text x="542.00" y="398.00" font-size="17" text-anchor="middle" font-weight="700" fill="#132e42">756</text>
+<text x="785.00" y="398.00" font-size="17" text-anchor="end" font-weight="400" fill="#132e42">855,413</text>
+<text x="904.00" y="398.00" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">Yes</text>
+<path d="M46.00,424.00 L1074.00,424.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="48.00" y="461.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">All candidate primes with 29 &lt; q ≤ 2,500. Only 2,269 attains the full order 756 in this range.</text>
+</g>
+</svg>

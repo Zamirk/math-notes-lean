@@ -1,0 +1,16 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'SunAntichain.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.decimal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.sun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.ten_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.add_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.weight_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.mersenne_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.even_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.odd_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAntichain.mersenne_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Antichains
+replaying Mersenne
+Kernel replay completed.

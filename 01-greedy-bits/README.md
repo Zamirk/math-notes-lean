@@ -1,6 +1,6 @@
 # What follows a run of ones?
 
-[← Mathematical notes in Lean](../README.md) · Chapter 01 of 06
+[← Mathematical notes in Lean](../README.md) · Chapter 01 of 08
 
 [![Lean verification](https://github.com/Zamirk/math-notes-lean/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Zamirk/math-notes-lean/actions/workflows/verify.yml)
 

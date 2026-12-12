@@ -7,4 +7,4 @@ authors:
     given-names: Samir
 date-released: 2026-12-12
 repository-code: "https://github.com/Zamirk/math-notes-lean"
-abstract: "Six Lean studies of greedy sequences, estimates for Erdős problems and counterexamples in number theory. Reproducible figures and AI assistance from OpenAI Codex."
+abstract: "Eight Lean studies on greedy sequences, Erdős problems, counterexamples and number theory. Proofs and reproducible figures with OpenAI Codex."

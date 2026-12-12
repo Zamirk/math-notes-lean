@@ -4,7 +4,7 @@
 
 **Samir Kahvedzic** · AI-assisted research with OpenAI Codex
 
-A greedy rule can leave a detectable pattern thousands of terms later. The first two notes prove such patterns. Two more isolate bounds from larger problems, and the final two give counterexamples with explicit witnesses.
+A greedy rule can leave a detectable pattern thousands of terms later. The first two notes prove such patterns. The remaining chapters cover bounds from Erdős problems, two explicit counterexamples and two questions about divisibility.
 
 ## Greedy sequences
 
@@ -27,6 +27,15 @@ A greedy rule can leave a detectable pattern thousands of terms later. The first
 | [05 · Pandigital ratios](05-pandigital-ratios/README.md) | A proposed maximum fails in every base from four onward. A separate search finds the actual maxima through base ten. | [Proof](05-pandigital-ratios/Pandigital.lean) |
 | [06 · Equal totients](06-equal-totients/README.md) | Two odd integers six apart disprove a proposed intermediate claim. The four-term OEIS question remains open. | [Proof](06-equal-totients/TotientPair.lean#L85) |
 
+## Number theory
+
+| Chapter | Result | Lean |
+|---|---|---|
+| [07 · Sun’s antichains](07-sun-antichains/README.md) | Sharp bounds on the number of summands give exact minima for Mersenne numbers. | [Proof](07-sun-antichains/Mersenne.lean) |
+| [08 · Gerasimov’s chains](08-gerasimov-chains/README.md) | A test for extending a solution by a prime yields infinite chains and a classification of residue classes. | [Proof](08-gerasimov-chains/Extensions.lean) |
+
+## A pattern in the data
+
 **A prime that keeps coming back.** In the squarefree Two-Up sequence, the prime 5 occurs at positions 4, 14, 29, 59, 119 and 239. Starting at 14, the displayed positions follow the rule $r \mapsto 2r+1$. [Chapter 2](02-squarefree-two-up/README.md) proves eventual recurrence for every prime.
 
 ![Return positions for primes in the squarefree Two-Up sequence.](02-squarefree-two-up/figures/returns.svg)
@@ -41,6 +50,6 @@ lake env bash verify.sh
 bash reproduce.sh
 ```
 
-All six chapters use Lean 4.33.1 and the same [Mathlib revision](lakefile.toml). Each chapter has its own build directory so that identically named declarations stay separate. The [workflow](.github/workflows/verify.yml) runs 55 named axiom checks, replays 16 modules through the Lean kernel and regenerates 11 figures. The numerical experiments supplement the formal proofs.
+All eight chapters use Lean 4.33.1 and the same [Mathlib revision](lakefile.toml). Each chapter has its own build directory so that identically named declarations stay separate. The [workflow](.github/workflows/verify.yml) runs 91 named axiom checks, replays 20 modules through the Lean kernel and regenerates 15 figures. The numerical experiments supplement the formal proofs.
 
 To check just one result, open its chapter and follow the instructions there. [Sources and authorship](ATTRIBUTION.md) records earlier work, reuse terms and the original commits.

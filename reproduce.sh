@@ -45,3 +45,15 @@ echo "Reproducing 06-equal-totients"
   python3 search.py
   python3 figures.py
 )
+
+echo "Reproducing 07-sun-antichains"
+(
+  cd 07-sun-antichains
+  python3 graphs.py
+)
+
+echo "Reproducing 08-gerasimov-chains"
+(
+  cd 08-gerasimov-chains
+  python3 graphs.py
+)

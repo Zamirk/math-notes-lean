@@ -6,7 +6,7 @@ export LEAN_NUM_THREADS=1
 mkdir -p .lake
 out=$(mktemp -d "$PWD/.lake/run-XXXXXXXX")
 chapters=(0?-*/)
-test "${#chapters[@]}" -eq 6
+test "${#chapters[@]}" -eq 8
 for chapter in "${chapters[@]}"; do
   chapter=${chapter%/}
   echo "Checking $chapter"
