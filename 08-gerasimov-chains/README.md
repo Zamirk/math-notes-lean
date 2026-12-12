@@ -18,7 +18,7 @@ Let $q$ be a prime. For **odd** $q$ with $q\nmid m$, [`step_iff`](Extensions.lea
 
 $$mq\text{ is a solution}\iff q\mid k^{m+1}+1\quad\text{and}\quad \operatorname{ord}_m(k)\mid q-1.$$
 
-Here $\operatorname{ord}_m(k)$ is the least positive $d$ with $k^d\equiv 1\pmod m$. The first condition checks the new prime. The second keeps the congruence true modulo $m$. In the example $\operatorname{ord}_{377}(8)=28$.
+The order of $k$ modulo $m$ is the least positive $d$ with $k^d\equiv 1\pmod m$. The first condition checks the new prime. The second keeps the congruence true modulo $m$. The order of 8 modulo 377 is 28.
 
 The full test [`prime_step_iff`](Extensions.lean) also covers $q=2$ and $q\mid m$.
 

@@ -459,7 +459,7 @@ Multiplying by $b^i$ and summing cancels every carry term, leaving $3X=Y$. If ea
 
 For $b\ge12$, write $b=3m+r$ with $r=0,1,2$ and $m\ge4$. Each construction has three classes whose labels may be permuted independently. We write $u,v,w$ for the current labels from the three permutations. Arrows below show the incoming and outgoing carries.
 
-##### Base $3m$
+##### Base 3m
 
 Take three permutations of $0,\ldots,m-1$. For each of the $m$ positions in the permutations, append one triple of columns.
 
@@ -471,7 +471,7 @@ Take three permutations of $0,\ldots,m-1$. For each of the $m$ positions in the 
 
 The input consists of three disjoint intervals. The output covers each residue class modulo three. There are $(m!)^3$ choices. [Lean proof](05-pandigital-ratios/Pandigital/Zero.lean)
 
-##### Base $3m+1$
+##### Base 3m + 1
 
 Take three permutations of $0,\ldots,m-2$. The three classes of ordinary columns are
 
@@ -490,7 +490,7 @@ Use the following order.
 
 The four exceptional inputs fill the gaps between the three ordinary input intervals. Their outputs are exactly $0,1,2,3$ in some order. The ordinary outputs cover $4,\ldots,3m$. [Lean proof](05-pandigital-ratios/Pandigital/One.lean)
 
-##### Base $3m+2$
+##### Base 3m + 2
 
 First use the five inputs $1,m+1,2m+1,2m+2,0$. Their outputs are $3,1,0,4,2$. The carries, including the initial zero, are $0,0,1,2,2,0$.
 
@@ -845,7 +845,7 @@ Let $q$ be a prime. For **odd** $q$ with $q\nmid m$, [`step_iff`](08-gerasimov-c
 
 $$mq\text{ is a solution}\iff q\mid k^{m+1}+1\quad\text{and}\quad \operatorname{ord}_m(k)\mid q-1.$$
 
-Here $\operatorname{ord}_m(k)$ is the least positive $d$ with $k^d\equiv 1\pmod m$. The first condition checks the new prime. The second keeps the congruence true modulo $m$. In the example $\operatorname{ord}_{377}(8)=28$.
+The order of $k$ modulo $m$ is the least positive $d$ with $k^d\equiv 1\pmod m$. The first condition checks the new prime. The second keeps the congruence true modulo $m$. The order of 8 modulo 377 is 28.
 
 The full test [`prime_step_iff`](08-gerasimov-chains/Extensions.lean) also covers $q=2$ and $q\mid m$.
 
