@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580" role="img">
+<title>Clear one bit and the next value falls</title>
+<desc>Each row shows a different position in A109812. The number after the mask is always smaller on the next row.</desc>
+<rect width="1120" height="580" fill="#f7fafb" rx="16"/>
+<text x="42" y="49" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#152d44" font-weight="700">Clear one bit and the next value falls</text>
+<text x="42" y="82" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#4b6479" font-weight="400">Each row shows a different position in A109812. The number after the mask is always smaller on the next row.</text>
+<text x="43" y="133" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#152d44" font-weight="700">r</text>
+<text x="90" y="133" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#152d44" font-weight="700">Binary mask</text>
+<text x="317" y="133" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#152d44" font-weight="700">Position</text>
+<text x="366" y="133" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#152d44" font-weight="700">Immediate successor</text>
+<text x="1067" y="133" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#152d44" font-weight="700">Value</text>
+<line x1="42" x2="1076" y1="146" y2="146" stroke="#dce6ec" stroke-width="1"/>
+<text x="43" y="177" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">0</text>
+<text x="90" y="177" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1111111111</text>
+<text x="317" y="177" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">3,555</text>
+<line x1="366" x2="971" y1="171" y2="171" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="971.0" y1="171" y2="171" stroke="#bd471a" stroke-width="17"/>
+<text x="1067" y="177" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#bd471a" font-weight="700">11,264</text>
+<text x="43" y="216" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">1</text>
+<text x="90" y="216" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1111111110</text>
+<text x="317" y="216" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">2,934</text>
+<line x1="366" x2="971" y1="210" y2="210" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="861.0" y1="210" y2="210" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="216" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">9,216</text>
+<text x="43" y="255" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">2</text>
+<text x="90" y="255" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1111111100</text>
+<text x="317" y="255" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">2,779</text>
+<line x1="366" x2="971" y1="249" y2="249" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="751.05" y1="249" y2="249" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="255" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">7,169</text>
+<text x="43" y="294" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">3</text>
+<text x="90" y="294" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1111111000</text>
+<text x="317" y="294" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">2,551</text>
+<line x1="366" x2="971" y1="288" y2="288" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="641.1600000000001" y1="288" y2="288" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="294" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">5,123</text>
+<text x="43" y="333" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">4</text>
+<text x="90" y="333" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1111110000</text>
+<text x="317" y="333" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">1,627</text>
+<line x1="366" x2="971" y1="327" y2="327" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="531.81" y1="327" y2="327" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="333" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">3,087</text>
+<text x="43" y="372" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">5</text>
+<text x="90" y="372" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1111100000</text>
+<text x="317" y="372" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">1,496</text>
+<line x1="366" x2="971" y1="366" y2="366" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="477.67" y1="366" y2="366" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="372" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">2,079</text>
+<text x="43" y="411" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">6</text>
+<text x="90" y="411" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1111000000</text>
+<text x="317" y="411" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">924</text>
+<line x1="366" x2="971" y1="405" y2="405" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="423.42" y1="405" y2="405" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="411" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">1,069</text>
+<text x="43" y="450" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">7</text>
+<text x="90" y="450" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1110000000</text>
+<text x="317" y="450" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">419</text>
+<line x1="366" x2="971" y1="444" y2="444" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="421.05" y1="444" y2="444" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="450" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">1,025</text>
+<text x="43" y="489" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">8</text>
+<text x="90" y="489" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1100000000</text>
+<text x="317" y="489" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">293</text>
+<line x1="366" x2="971" y1="483" y2="483" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="372.61" y1="483" y2="483" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="489" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">123</text>
+<text x="43" y="528" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">9</text>
+<text x="90" y="528" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#152d44" font-weight="500">1000000000</text>
+<text x="317" y="528" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4b6479" font-weight="400">164</text>
+<line x1="366" x2="971" y1="522" y2="522" stroke="#e5edf0" stroke-width="17"/>
+<line x1="366" x2="370.67" y1="522" y2="522" stroke="#087569" stroke-width="17"/>
+<text x="1067" y="528" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#087569" font-weight="700">87</text>
+</svg>
